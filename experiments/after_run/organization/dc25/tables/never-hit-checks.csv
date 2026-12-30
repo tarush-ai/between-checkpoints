@@ -1,0 +1,4 @@
+address,alternative_lag,fresh,full,held,name,sign,verified,visits
+13929,"[true, true]",True,True,"[0.04494713324311306, 0.050066409312421456]",B9U105,1,True,"[22480, 25640, 29052]"
+18295,"[true, true]",True,True,"[0.06413757007976528, 0.06796113176824292]",B11U1399,1,True,"[19200, 22480, 25640, 29052]"
+20544,"[false, false]",False,False,"[-0.05955638278828701, -0.09090397127874894]",B13U576,-1,False,"[22480, 25640]"

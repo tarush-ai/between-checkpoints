@@ -1,0 +1,16 @@
+{
+  "adjudicate-r1/1": {"mode":"predictor","kind":"stats","models":[10560,10580,26400,26420],"dates":[10560,10561,10562,10563,10564,10565,10566,10567,10568,10569,10570,10571,10572,10573,10574,10575,10576,10577,10578,10579,10580,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420]},
+  "calibration-r1/0": {"kind":"native","parent":10560,"steps":20,"mode":"diagnostic","arm":"controls","debit":9},
+  "calibration-r1/1": {"kind":"native","parent":26400,"steps":20,"mode":"diagnostic","arm":"controls","debit":9},
+  "velocity-r1/0": {"mode":"vel","kind":"stats","models":[3600,3620,3840,3860,6720,6740,11040,11060,18000,18020,20400,20420],"dates":[3600,3601,3602,3603,3604,3605,3606,3607,3608,3609,3610,3611,3612,3613,3614,3615,3616,3617,3618,3619,3620,3840,3841,3842,3843,3844,3845,3846,3847,3848,3849,3850,3851,3852,3853,3854,3855,3856,3857,3858,3859,3860,6720,6721,6722,6723,6724,6725,6726,6727,6728,6729,6730,6731,6732,6733,6734,6735,6736,6737,6738,6739,6740,11040,11041,11042,11043,11044,11045,11046,11047,11048,11049,11050,11051,11052,11053,11054,11055,11056,11057,11058,11059,11060,18000,18001,18002,18003,18004,18005,18006,18007,18008,18009,18010,18011,18012,18013,18014,18015,18016,18017,18018,18019,18020,20400,20401,20402,20403,20404,20405,20406,20407,20408,20409,20410,20411,20412,20413,20414,20415,20416,20417,20418,20419,20420]},
+  "interior-r1/0": {"kind":"native","parent":3600,"steps":20,"mode":"diagnostic","arm":"velocity","debit":0},
+  "interior-r1/1": {"kind":"native","parent":3840,"steps":20,"mode":"diagnostic","arm":"velocity","debit":0},
+  "interior-r1/2": {"kind":"native","parent":6720,"steps":20,"mode":"diagnostic","arm":"velocity","debit":0},
+  "interior-r1/3": {"kind":"native","parent":11040,"steps":20,"mode":"diagnostic","arm":"velocity","debit":0},
+  "interior-r1/4": {"kind":"native","parent":18000,"steps":20,"mode":"diagnostic","arm":"velocity","debit":0},
+  "interior-r1/5": {"kind":"native","parent":20400,"steps":20,"mode":"diagnostic","arm":"velocity","debit":0},
+  "boundary-r1/0": {"kind":"native","mode":"diagnostic","arm":"boundary","parent":3600,"steps":20,"debit":0},
+  "boundary-r1/1": {"kind":"native","mode":"diagnostic","arm":"boundary","parent":26400,"steps":20,"debit":0},
+  "rounding-r1/0": {"kind":"native","mode":"diagnostic","arm":"boundary","parent":3600,"steps":20,"debit":0},
+  "rounding-r1/1": {"kind":"native","mode":"diagnostic","arm":"boundary","parent":26400,"steps":20,"debit":0}
+}

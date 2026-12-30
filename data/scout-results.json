@@ -1,0 +1,927 @@
+{
+  "status": "exploratory_scout",
+  "results": [
+    {
+      "model": {
+        "rank": 1,
+        "id": "datadecide-dolma1_7-90m",
+        "model": "allenai/DataDecide-dolma1_7-90M",
+        "revision": "cd8df3a29d8663297ba7b1afb82b77ec07eff5f2",
+        "total_parameters": 124507152,
+        "stored_tensor_elements": 124507152,
+        "architecture": "dense_or_hybrid",
+        "final_norm": true
+      },
+      "rows": [
+        {
+          "phenomenon_id": "M003",
+          "metric": "sum of opposite-tail token enrichment over within-document token prevalence",
+          "estimate": 1.1770432113944396,
+          "ci95": [
+            1.1035083548325448,
+            1.2526204375255279
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 828,
+          "positive_token": 1157,
+          "negative_token": 285,
+          "limitation": "lexical proxy only; semantic distinctness and computational roles unvalidated"
+        },
+        {
+          "phenomenon_id": "M011",
+          "metric": "double-negative versus double-positive quadrant damage, each minus matched ablation",
+          "estimate": -0.0006518685891023779,
+          "ci95": [
+            -0.0016188008513381646,
+            0.0003252593610113751
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "limitation": "local late-layer NLL extension; not original long-reasoning phenotype; inspect exported count/magnitude matching"
+        },
+        {
+          "phenomenon_id": "M014",
+          "metric": "held-out current-token explained-variance excess over label permutation",
+          "estimate": 1.8560056993737817,
+          "ci95": [
+            1.7120936574181542,
+            2.0009599897777663
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 74,
+          "unadjusted_explained_variance": {
+            "estimate": 0.9319961748551577,
+            "ci95": [
+              0.8292566253745463,
+              1.0396122550824658
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          }
+        },
+        {
+          "phenomenon_id": "M015",
+          "metric": "incremental lag-token predictive variance versus within-current-token permutation",
+          "estimate": 0.2737052776303237,
+          "ci95": [
+            0.21443690040196017,
+            0.3380235835964413
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 770,
+          "limitation": "exploratory additive conditioning; no causal transfer claim"
+        },
+        {
+          "phenomenon_id": "M016",
+          "metric": "held-out position-profile explained variance",
+          "estimate": 0.9896974172443151,
+          "ci95": [
+            0.9844290513312444,
+            0.9949585234746336
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 1060,
+          "rotated_content_estimate": {
+            "estimate": 0.9891443774104118,
+            "ci95": [
+              0.9842333756620064,
+              0.9938800987089053
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "limitation": "position index association; length/BOS intervention still required"
+        },
+        {
+          "phenomenon_id": "M018",
+          "metric": "copy-position NLL ablation increase minus same-layer comparator increase",
+          "estimate": 2.123471508733928,
+          "ci95": [
+            1.9556208983063699,
+            2.2924611472291874
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "copying_behavior_advantage": {
+            "estimate": 10.595223128795624,
+            "ci95": [
+              10.455074713379144,
+              10.737856298685074
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "selected_head": [
+            9,
+            2
+          ],
+          "limitation": "source-level mediation and natural-prompt generalization still required"
+        },
+        {
+          "phenomenon_id": "M019",
+          "metric": "copy-position NLL ablation increase minus same-layer comparator increase",
+          "estimate": 0.6529421876184642,
+          "ci95": [
+            0.6090624317992479,
+            0.6974591014324687
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "copying_behavior_advantage": {
+            "estimate": 10.595223128795624,
+            "ci95": [
+              10.455074713379144,
+              10.737856298685074
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "selected_head": [
+            10,
+            1
+          ],
+          "limitation": "source-level mediation and natural-prompt generalization still required"
+        },
+        {
+          "phenomenon_id": "M021",
+          "metric": "first-token attention minus uniform causal-attention mass",
+          "estimate": 0.8524901615455747,
+          "ci95": [
+            0.8418633281020448,
+            0.862825247598812
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_head": [
+            10,
+            5
+          ],
+          "content_rotation": {
+            "estimate": 0.8513311659314154,
+            "ci95": [
+              0.8402560369439839,
+              0.8618285081444724
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "evidence_level": "observational"
+        },
+        {
+          "phenomenon_id": "M022",
+          "metric": "channel maximum / typical residual magnitude",
+          "estimate": 907.2929306030273,
+          "ci95": [
+            898.7002774238587,
+            916.5441113710403
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_layer_channel": [
+            7,
+            25
+          ],
+          "evidence_level": "observational",
+          "limitation": "extremeness screen; five-property source phenotype and causal mechanism not adjudicated"
+        },
+        {
+          "phenomenon_id": "M049",
+          "metric": "entropy change from doubling entropy candidate minus random late neuron",
+          "estimate": 0.0005507545835570227,
+          "ci95": [
+            9.506444810973847e-05,
+            0.00095725667192994
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "target_rank_change": {
+            "estimate": 0.2469975497588166,
+            "ci95": [
+              0.08895986556472053,
+              0.41974877815628125
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "loss_change": {
+            "estimate": 5.983306832035851e-05,
+            "ci95": [
+              -0.00013419700575241223,
+              0.0002671526032997917
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "final_rms_change": {
+            "estimate": 0.0026760805653793795,
+            "ci95": [
+              0.0019580080317666672,
+              0.003394633698226812
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "limitation": "norm mediation, token-rank preservation and source-positive control remain gates"
+        },
+        {
+          "phenomenon_id": "M050",
+          "metric": "fixed positive-minus-negative token-set probability shift versus random-neuron dose",
+          "estimate": 0.006326206399535295,
+          "ci95": [
+            0.00573799455378321,
+            0.006932177326416422
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "limitation": "weight-derived sets; semantic token-class labeling and off-target controls remain unvalidated"
+        },
+        {
+          "phenomenon_id": "M051",
+          "metric": "mean per-document excess kurtosis of discovery-selected neuron",
+          "estimate": 20.68965892493725,
+          "ci95": [
+            13.00755965001881,
+            30.529628624953318
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 133,
+          "clipped_001_999": {
+            "estimate": 8.02381306141615,
+            "ci95": [
+              7.253667267970741,
+              8.795599892735481
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "lexical_tail_proxy": {
+            "estimate": 1.1770432113944396,
+            "ci95": [
+              1.1035083548325448,
+              1.2526204375255279
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "limitation": "short scout and sampled neurons; not a full-distribution or seed replication"
+        }
+      ],
+      "stage": "scout",
+      "scores_calibrated": false,
+      "baseline_nll": {
+        "estimate": 3.4953636843711138,
+        "ci95": [
+          3.4387517381925137,
+          3.557487677410245
+        ],
+        "n_clusters": 128,
+        "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+      },
+      "selection_rule": "none; feasibility study only"
+    },
+    {
+      "model": {
+        "rank": 2,
+        "id": "harshbhanushali7705-bhanu-98m-base",
+        "model": "HarshBhanushali7705/Bhanu-98M-Base",
+        "revision": "2211098734b20c4e6aa59aac3825f6d8b0994a59",
+        "total_parameters": 98411904,
+        "stored_tensor_elements": 98411904,
+        "architecture": "dense_or_hybrid",
+        "final_norm": true
+      },
+      "rows": [
+        {
+          "phenomenon_id": "M003",
+          "metric": "sum of opposite-tail token enrichment over within-document token prevalence",
+          "estimate": 1.0329505405690813,
+          "ci95": [
+            0.9689348731094526,
+            1.094453796509948
+          ],
+          "n_clusters": 63,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 1499,
+          "positive_token": 235,
+          "negative_token": 2688,
+          "limitation": "lexical proxy only; semantic distinctness and computational roles unvalidated"
+        },
+        {
+          "phenomenon_id": "M011",
+          "metric": "double-negative versus double-positive quadrant damage, each minus matched ablation",
+          "estimate": -5.936083294955097e-05,
+          "ci95": [
+            -0.0002018630208240779,
+            8.405858897617678e-05
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "limitation": "local late-layer NLL extension; not original long-reasoning phenotype; inspect exported count/magnitude matching"
+        },
+        {
+          "phenomenon_id": "M014",
+          "metric": "held-out current-token explained-variance excess over label permutation",
+          "estimate": 1.6579403458163142,
+          "ci95": [
+            1.51763155721128,
+            1.813820378575474
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 2182,
+          "unadjusted_explained_variance": {
+            "estimate": 0.8298636527360941,
+            "ci95": [
+              0.7057105894718007,
+              0.9727245262949509
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          }
+        },
+        {
+          "phenomenon_id": "M015",
+          "metric": "incremental lag-token predictive variance versus within-current-token permutation",
+          "estimate": 0.9289700567460386,
+          "ci95": [
+            0.7446255934282817,
+            1.1251138850733695
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 888,
+          "limitation": "exploratory additive conditioning; no causal transfer claim"
+        },
+        {
+          "phenomenon_id": "M016",
+          "metric": "held-out position-profile explained variance",
+          "estimate": 0.8884154269471765,
+          "ci95": [
+            0.8707694245036691,
+            0.9047271699877456
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 1995,
+          "rotated_content_estimate": {
+            "estimate": 0.878073706291616,
+            "ci95": [
+              0.8660300660878419,
+              0.8900636333040893
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "limitation": "position index association; length/BOS intervention still required"
+        },
+        {
+          "phenomenon_id": "M018",
+          "metric": "copy-position NLL ablation increase minus same-layer comparator increase",
+          "estimate": 0.741106019471772,
+          "ci95": [
+            0.6365353214496281,
+            0.8508171969733667
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "copying_behavior_advantage": {
+            "estimate": 10.068519234657288,
+            "ci95": [
+              9.814667429775,
+              10.285797258093954
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "selected_head": [
+            4,
+            6
+          ],
+          "limitation": "source-level mediation and natural-prompt generalization still required"
+        },
+        {
+          "phenomenon_id": "M019",
+          "metric": "copy-position NLL ablation increase minus same-layer comparator increase",
+          "estimate": 2.629518039524555,
+          "ci95": [
+            2.475190522801131,
+            2.784207999380305
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "copying_behavior_advantage": {
+            "estimate": 10.068519234657288,
+            "ci95": [
+              9.814667429775,
+              10.285797258093954
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "selected_head": [
+            9,
+            6
+          ],
+          "limitation": "source-level mediation and natural-prompt generalization still required"
+        },
+        {
+          "phenomenon_id": "M021",
+          "metric": "first-token attention minus uniform causal-attention mass",
+          "estimate": 0.8170434264466166,
+          "ci95": [
+            0.8042583892354742,
+            0.8293288840446621
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_head": [
+            9,
+            9
+          ],
+          "content_rotation": {
+            "estimate": 0.8132168668650507,
+            "ci95": [
+              0.8007156968910664,
+              0.82510233920556
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "evidence_level": "observational"
+        },
+        {
+          "phenomenon_id": "M022",
+          "metric": "channel maximum / typical residual magnitude",
+          "estimate": 422.7265901565552,
+          "ci95": [
+            416.37063670158386,
+            428.8383001208305
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_layer_channel": [
+            7,
+            126
+          ],
+          "evidence_level": "observational",
+          "limitation": "extremeness screen; five-property source phenotype and causal mechanism not adjudicated"
+        },
+        {
+          "phenomenon_id": "M049",
+          "metric": "entropy change from doubling entropy candidate minus random late neuron",
+          "estimate": 0.03530374824185856,
+          "ci95": [
+            0.03156671209653723,
+            0.03944477993172767
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "target_rank_change": {
+            "estimate": 1.0950367533660028,
+            "ci95": [
+              0.3940303314877383,
+              1.8471920730255074
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "loss_change": {
+            "estimate": -0.00015673458322496003,
+            "ci95": [
+              -0.000852403638670829,
+              0.0005334550676998615
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "final_rms_change": {
+            "estimate": 24.938657976686954,
+            "ci95": [
+              22.645092011243104,
+              27.393953900970516
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "limitation": "norm mediation, token-rank preservation and source-positive control remain gates"
+        },
+        {
+          "phenomenon_id": "M050",
+          "metric": "fixed positive-minus-negative token-set probability shift versus random-neuron dose",
+          "estimate": -0.0008514067467331188,
+          "ci95": [
+            -0.0009490097450566282,
+            -0.0007571123038360385
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "limitation": "weight-derived sets; semantic token-class labeling and off-target controls remain unvalidated"
+        },
+        {
+          "phenomenon_id": "M051",
+          "metric": "mean per-document excess kurtosis of discovery-selected neuron",
+          "estimate": 50.67638164758682,
+          "ci95": [
+            42.485987996682525,
+            59.702048119157546
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 507,
+          "clipped_001_999": {
+            "estimate": 40.97430571913719,
+            "ci95": [
+              34.99038660749793,
+              47.48639682419597
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "lexical_tail_proxy": {
+            "estimate": 1.0329505405690813,
+            "ci95": [
+              0.9689348731094526,
+              1.094453796509948
+            ],
+            "n_clusters": 63,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "limitation": "short scout and sampled neurons; not a full-distribution or seed replication"
+        }
+      ],
+      "stage": "scout",
+      "scores_calibrated": false,
+      "baseline_nll": {
+        "estimate": 3.370798649266362,
+        "ci95": [
+          3.3011356307659296,
+          3.440716855926439
+        ],
+        "n_clusters": 128,
+        "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+      },
+      "selection_rule": "none; feasibility study only"
+    },
+    {
+      "model": {
+        "rank": 3,
+        "id": "mojolearn-162m",
+        "model": "mojolearn-ai/mojolearn-162m",
+        "revision": "7bb97ffcf51412d3140c70db9f46184e524c27ff",
+        "total_parameters": 162147840,
+        "stored_tensor_elements": 162147840,
+        "architecture": "dense_or_hybrid",
+        "final_norm": false
+      },
+      "rows": [
+        {
+          "phenomenon_id": "M003",
+          "metric": "sum of opposite-tail token enrichment over within-document token prevalence",
+          "estimate": 1.1272247579114354,
+          "ci95": [
+            1.020927077989475,
+            1.2377670598506327
+          ],
+          "n_clusters": 60,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 69,
+          "positive_token": 257,
+          "negative_token": 3057,
+          "limitation": "lexical proxy only; semantic distinctness and computational roles unvalidated"
+        },
+        {
+          "phenomenon_id": "M011",
+          "metric": "double-negative versus double-positive quadrant damage, each minus matched ablation",
+          "estimate": 0.0015091605378074746,
+          "ci95": [
+            0.0008767295009533882,
+            0.0021409990698430183
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "limitation": "local late-layer NLL extension; not original long-reasoning phenotype; inspect exported count/magnitude matching"
+        },
+        {
+          "phenomenon_id": "M014",
+          "metric": "held-out current-token explained-variance excess over label permutation",
+          "estimate": 1.3167842896655202,
+          "ci95": [
+            1.231818946241401,
+            1.394120342703536
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 827,
+          "unadjusted_explained_variance": {
+            "estimate": 0.6733773828018457,
+            "ci95": [
+              0.6158151921932585,
+              0.7324696246592793
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          }
+        },
+        {
+          "phenomenon_id": "M015",
+          "metric": "incremental lag-token predictive variance versus within-current-token permutation",
+          "estimate": 0.04294653213401034,
+          "ci95": [
+            0.026085234819038305,
+            0.06168043826692154
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 520,
+          "limitation": "exploratory additive conditioning; no causal transfer claim"
+        },
+        {
+          "phenomenon_id": "M016",
+          "metric": "held-out position-profile explained variance",
+          "estimate": 0.99004733748734,
+          "ci95": [
+            0.9318547493312508,
+            1.0365081636002287
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 615,
+          "rotated_content_estimate": {
+            "estimate": 0.9870576462708414,
+            "ci95": [
+              0.9462615439668298,
+              1.0270805067615583
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "limitation": "position index association; length/BOS intervention still required"
+        },
+        {
+          "phenomenon_id": "M018",
+          "metric": "copy-position NLL ablation increase minus same-layer comparator increase",
+          "estimate": 7.2358697056770325,
+          "ci95": [
+            7.121937719546258,
+            7.347233291529119
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "copying_behavior_advantage": {
+            "estimate": 9.894074201583862,
+            "ci95": [
+              9.747172236815095,
+              10.049592400714754
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "selected_head": [
+            4,
+            6
+          ],
+          "limitation": "source-level mediation and natural-prompt generalization still required"
+        },
+        {
+          "phenomenon_id": "M019",
+          "metric": "copy-position NLL ablation increase minus same-layer comparator increase",
+          "estimate": 5.667243599891663,
+          "ci95": [
+            5.565370920859277,
+            5.771488267369568
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "copying_behavior_advantage": {
+            "estimate": 9.894074201583862,
+            "ci95": [
+              9.747172236815095,
+              10.049592400714754
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "selected_head": [
+            5,
+            11
+          ],
+          "limitation": "source-level mediation and natural-prompt generalization still required"
+        },
+        {
+          "phenomenon_id": "M021",
+          "metric": "first-token attention minus uniform causal-attention mass",
+          "estimate": 0.6131091918796301,
+          "ci95": [
+            0.5966308682109229,
+            0.6289372772560455
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_head": [
+            7,
+            0
+          ],
+          "content_rotation": {
+            "estimate": 0.6042181560166596,
+            "ci95": [
+              0.5890085296684361,
+              0.6188463888342909
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "evidence_level": "observational"
+        },
+        {
+          "phenomenon_id": "M022",
+          "metric": "channel maximum / typical residual magnitude",
+          "estimate": 186.4736955165863,
+          "ci95": [
+            180.5580699145794,
+            191.3684382200241
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_layer_channel": [
+            4,
+            502
+          ],
+          "evidence_level": "observational",
+          "limitation": "extremeness screen; five-property source phenotype and causal mechanism not adjudicated"
+        },
+        {
+          "phenomenon_id": "M049",
+          "status": "not_applicable_no_final_norm",
+          "score_0_10": null
+        },
+        {
+          "phenomenon_id": "M050",
+          "metric": "fixed positive-minus-negative token-set probability shift versus random-neuron dose",
+          "estimate": -0.01505223149433732,
+          "ci95": [
+            -0.01571401144938136,
+            -0.014327398144087056
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "limitation": "weight-derived sets; semantic token-class labeling and off-target controls remain unvalidated"
+        },
+        {
+          "phenomenon_id": "M051",
+          "metric": "mean per-document excess kurtosis of discovery-selected neuron",
+          "estimate": 40.65582903474569,
+          "ci95": [
+            27.854875420220196,
+            54.28778697643429
+          ],
+          "n_clusters": 64,
+          "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory",
+          "score_0_10": null,
+          "status": "exploratory_unvalidated_adapter",
+          "selection_evidence": "not_confirmatory",
+          "selected_flat_unit": 429,
+          "clipped_001_999": {
+            "estimate": 23.501137264072895,
+            "ci95": [
+              18.14214644981548,
+              29.349719430692478
+            ],
+            "n_clusters": 64,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "lexical_tail_proxy": {
+            "estimate": 1.1272247579114354,
+            "ci95": [
+              1.020927077989475,
+              1.2377670598506327
+            ],
+            "n_clusters": 60,
+            "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+          },
+          "limitation": "short scout and sampled neurons; not a full-distribution or seed replication"
+        }
+      ],
+      "stage": "scout",
+      "scores_calibrated": false,
+      "baseline_nll": {
+        "estimate": 3.9473742805421352,
+        "ci95": [
+          3.869868535036221,
+          4.023596083652228
+        ],
+        "n_clusters": 128,
+        "ci_method": "percentile document/prompt-family bootstrap, 2000 draws; exploratory"
+      },
+      "selection_rule": "none; feasibility study only"
+    }
+  ],
+  "failures": [],
+  "decision_score_policy": "Exploratory estimates have no calibrated 0–10 scores."
+}

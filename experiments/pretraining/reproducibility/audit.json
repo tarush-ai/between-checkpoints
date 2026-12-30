@@ -1,0 +1,234 @@
+{
+  "steps": 29052,
+  "distinct_rng_tuples": 1,
+  "mask_exclusions": 1960,
+  "lr_double_deltas": 826,
+  "max_lr_delta": 8.673617379884035e-19,
+  "checkpoints": [
+    0,
+    12,
+    285,
+    295,
+    1250,
+    2500,
+    3750,
+    5000,
+    6250,
+    7500,
+    8750,
+    10000,
+    11250,
+    12500,
+    13750,
+    15000,
+    15010,
+    16250,
+    17500,
+    18750,
+    20000,
+    21250,
+    22500,
+    23750,
+    25000,
+    26250,
+    27500,
+    28750,
+    29042,
+    29052
+  ],
+  "historical": [
+    {
+      "step": 0,
+      "tensors": 99,
+      "exact_values": 76394880,
+      "rmse": 0.0,
+      "relative_l2": 0.0
+    },
+    {
+      "step": 1250,
+      "tensors": 0,
+      "exact_values": 146691,
+      "rmse": 0.14939029682471727,
+      "relative_l2": 1.0988572887066927
+    },
+    {
+      "step": 2500,
+      "tensors": 0,
+      "exact_values": 121348,
+      "rmse": 0.20267289697411953,
+      "relative_l2": 1.1626674458578323
+    },
+    {
+      "step": 3750,
+      "tensors": 0,
+      "exact_values": 114050,
+      "rmse": 0.22712200077841677,
+      "relative_l2": 1.192658805599297
+    },
+    {
+      "step": 5000,
+      "tensors": 0,
+      "exact_values": 108291,
+      "rmse": 0.23856217119884524,
+      "relative_l2": 1.2112219800276338
+    },
+    {
+      "step": 6250,
+      "tensors": 0,
+      "exact_values": 99458,
+      "rmse": 0.243118543138899,
+      "relative_l2": 1.2236054315537177
+    },
+    {
+      "step": 7500,
+      "tensors": 0,
+      "exact_values": 97540,
+      "rmse": 0.2437954421635544,
+      "relative_l2": 1.2322815076835176
+    },
+    {
+      "step": 8750,
+      "tensors": 0,
+      "exact_values": 94850,
+      "rmse": 0.2418418175125465,
+      "relative_l2": 1.2389448666034484
+    },
+    {
+      "step": 10000,
+      "tensors": 0,
+      "exact_values": 89859,
+      "rmse": 0.23811200375339542,
+      "relative_l2": 1.2443177646575279
+    },
+    {
+      "step": 11250,
+      "tensors": 0,
+      "exact_values": 88322,
+      "rmse": 0.23308592562071748,
+      "relative_l2": 1.2489996668924068
+    },
+    {
+      "step": 12500,
+      "tensors": 0,
+      "exact_values": 84485,
+      "rmse": 0.2269871063713298,
+      "relative_l2": 1.252680035850549
+    },
+    {
+      "step": 13750,
+      "tensors": 0,
+      "exact_values": 84099,
+      "rmse": 0.22007906662158078,
+      "relative_l2": 1.2557196692138364
+    },
+    {
+      "step": 15000,
+      "tensors": 0,
+      "exact_values": 82565,
+      "rmse": 0.2126407127806027,
+      "relative_l2": 1.2582767612760626
+    },
+    {
+      "step": 16250,
+      "tensors": 0,
+      "exact_values": 80646,
+      "rmse": 0.20488040686461959,
+      "relative_l2": 1.2605893416243887
+    },
+    {
+      "step": 17500,
+      "tensors": 0,
+      "exact_values": 79879,
+      "rmse": 0.1970252902616661,
+      "relative_l2": 1.2623272361150957
+    },
+    {
+      "step": 18750,
+      "tensors": 0,
+      "exact_values": 79113,
+      "rmse": 0.189325056627674,
+      "relative_l2": 1.26367324167592
+    },
+    {
+      "step": 20000,
+      "tensors": 0,
+      "exact_values": 78729,
+      "rmse": 0.18204796683687308,
+      "relative_l2": 1.2645308509164734
+    },
+    {
+      "step": 21250,
+      "tensors": 0,
+      "exact_values": 78342,
+      "rmse": 0.1754800781173975,
+      "relative_l2": 1.2650094511216587
+    },
+    {
+      "step": 22500,
+      "tensors": 0,
+      "exact_values": 77959,
+      "rmse": 0.16984732893159002,
+      "relative_l2": 1.265197678453282
+    },
+    {
+      "step": 23750,
+      "tensors": 0,
+      "exact_values": 77190,
+      "rmse": 0.1653444407616038,
+      "relative_l2": 1.2651257814262236
+    },
+    {
+      "step": 25000,
+      "tensors": 0,
+      "exact_values": 76420,
+      "rmse": 0.16202840849490688,
+      "relative_l2": 1.2649266283057132
+    },
+    {
+      "step": 26250,
+      "tensors": 0,
+      "exact_values": 74885,
+      "rmse": 0.1598553107056915,
+      "relative_l2": 1.2647368192937858
+    },
+    {
+      "step": 27500,
+      "tensors": 0,
+      "exact_values": 74884,
+      "rmse": 0.15860020227709992,
+      "relative_l2": 1.2645433782463076
+    },
+    {
+      "step": 28750,
+      "tensors": 0,
+      "exact_values": 74500,
+      "rmse": 0.1579089281697641,
+      "relative_l2": 1.2644412999278838
+    },
+    {
+      "step": 29042,
+      "tensors": 0,
+      "exact_values": 74502,
+      "rmse": 0.1577810331282894,
+      "relative_l2": 1.264422136565694
+    },
+    {
+      "step": 29052,
+      "tensors": 0,
+      "exact_values": 74499,
+      "rmse": 0.1577766528374288,
+      "relative_l2": 1.264421620145324
+    }
+  ],
+  "sha256": {
+    "lr-f64le.bin": "106f57a11cab821f4a1114e716fea172ee50cc681afca9f0b6a2757eddacbd63",
+    "step-sha256.bin": "114399bf065727f2dfae20522e21a942c76b956351f91eb46513b513e1259906",
+    "out/Reference/records.jsonl": "e4fcece0ef0c6e16e306ed9d3056ea3a472fbb3d6a8df6bad2befbaf274d667d",
+    "out/Reference/config.yaml": "c51c089d393c65c66448a3e147eab6a765a7430e86eff03d416ca8d834a5f92c",
+    "out/Reference/data-indices/rank0.tsv.gz": "dc1d8cd659372d1a5d43c5127b4f80f84f60cb6c3e605ada6c0094c66e9444c7",
+    "manifest.json": "708c05371b334a74e512e01b15f8b7baedd53f2e5528947aa67b5c6a09cb836d",
+    "order.npy": "6c9de8bf4f343be67c474aeac0540e87fcca788d55d411ea0ae9e12920c66d25",
+    "tokens.bin": "8eab2ca803781ca8a5041d141da21f9581a8629427aeb1e3e3444cdc4f865730",
+    "src.tgz": "35f1c1c8ebdb90890f744172b9c51dd0c12f3a60c98439a37cdd86f111830529"
+  }
+}

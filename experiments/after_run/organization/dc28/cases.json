@@ -1,0 +1,9 @@
+{
+  "clocks-r1/0": {"kind":"stats","mode":"keys","models":[960,1440,2160,5040]},
+  "clocks-r1/2": {"kind":"stats","mode":"census","models":[960,5040,11280,16800,22800,29052]},
+  "confirmation-r1/2": {"kind":"stats","mode":"panel","models":[960,5040,11280,16800,22800,29052],"refs":["census"]},
+  "court-r1/1": {"kind":"stats","mode":"alternate","models":[960,29052],"natural":true,"refs":["start","text"],"text":true},
+  "links-r1/2": {"kind":"stats","mode":"text","models":[960,5040,11280,16800,22800,29052],"natural":true,"text":true},
+  "paths-r1/1": {"kind":"stats","mode":"start","models":[960,5040,11280,16800,22800,29052],"natural":true},
+  "shape-r1/0": {"kind":"stats","mode":"shape","models":[960,5040,11280,16800,22800,29052],"natural":true}
+}

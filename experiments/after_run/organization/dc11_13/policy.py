@@ -1,0 +1,7 @@
+import re
+E=(6480,12000,19200,23280)
+H=(6240,11760,19680,23760)
+ALL=E+H
+LIVE=tuple(x for x in H if x!=6240)
+DATES=E+LIVE
+BLOCK=(2,4,8,11)

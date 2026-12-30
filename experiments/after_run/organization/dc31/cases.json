@@ -1,0 +1,10 @@
+{
+  "early-r1/0": {"kind":"native","mode":"replay","parent":7920,"pilot":false,"refs":[],"siblings":11,"steps":20,"study":"moments","transitions":184,"windows":[7920]},
+  "early-r1/1": {"kind":"native","mode":"replay","parent":8160,"pilot":false,"refs":[],"siblings":11,"steps":20,"study":"moments","transitions":184,"windows":[8160]},
+  "early-r1/2": {"kind":"native","mode":"replay","parent":8400,"pilot":false,"refs":[],"siblings":11,"steps":20,"study":"moments","transitions":184,"windows":[8400]},
+  "late-r1/0": {"kind":"native","mode":"replay","parent":17040,"pilot":false,"refs":[],"siblings":11,"steps":20,"study":"moments","transitions":184,"windows":[17040]},
+  "late-r1/1": {"kind":"native","mode":"replay","parent":17280,"pilot":false,"refs":[],"siblings":11,"steps":20,"study":"moments","transitions":184,"windows":[17280]},
+  "late-r1/2": {"kind":"native","mode":"replay","parent":17520,"pilot":false,"refs":[],"siblings":11,"steps":20,"study":"moments","transitions":184,"windows":[17520]},
+  "lessons-r1/0": {"kind":"native","mode":"replay","parent":4080,"pilot":false,"refs":[],"siblings":13,"steps":20,"study":"implant","transitions":226,"windows":[4080]},
+  "pilot-r1/0": {"kind":"native","mode":"replay","parent":4320,"pilot":true,"refs":[],"siblings":5,"steps":20,"study":"moments","transitions":15,"windows":[4320]}
+}

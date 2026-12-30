@@ -1,0 +1,28 @@
+agreed,count,historical,id,joint,later,simple,steps,registered_pair,interpretation
+True,2,"[true,false]",M003,"[true,false,true,true]","[true,false]",True,"[29042,29052]","[true,false]",calendar crosscheck only
+True,0,"[false,false]",M006,"[false,false,false,false]","[false,false]",True,[],"[false,false]",supplement required
+True,0,"[false,false]",M007,"[false,false,false,false]","[false,false]",True,[],"[false,false]",supplement required
+True,0,"[true,true]",M008,"[false,false,false,false]","[true,true]",False,[],"[true,true]",supplement required
+True,0,"[false,false]",M009,"[false,false,false,false]","[false,false]",True,[],"[false,false]",supplement required
+True,0,"[true,false]",M012,"[false,false,false,false]","[true,false]",False,[],"[true,false]",supplement required
+True,0,"[true,false]",M013,"[false,false,false,false]","[true,false]",False,[],"[true,false]",supplement required
+True,2,"[true,true]",M014,"[true,true,true,true]","[true,true]",True,"[29042,29052]","[true,true]",calendar crosscheck only
+True,2,"[false,false]",M015,"[false,false,true,false]","[false,false]",True,"[29042,29052]","[false,false]",calendar crosscheck only
+True,2,"[true,false]",M016,"[true,false,true,true]","[true,false]",True,"[29042,29052]","[true,false]",calendar crosscheck only
+True,2,"[true,false]",M017,"[true,false,true,true]","[true,false]",True,"[29042,29052]","[true,false]",calendar crosscheck only
+True,2,"[true,true]",M018,"[true,true,true,true]","[true,true]",True,"[29042,29052]","[true,true]",calendar crosscheck only
+True,2,"[true,false]",M019,"[true,false,true,true]","[true,false]",True,"[29042,29052]","[true,false]",calendar crosscheck only
+True,2,"[true,true]",M020,"[true,true,true,true]","[true,true]",True,"[29042,29052]","[true,true]",calendar crosscheck only
+True,2,"[true,true]",M021,"[true,true,true,true]","[true,true]",True,"[29042,29052]","[true,true]",calendar crosscheck only
+True,2,"[true,false]",M022,"[true,false,true,true]","[true,false]",True,"[29042,29052]","[true,false]",calendar crosscheck only
+True,2,"[false,false]",M023,"[false,false,true,false]","[false,false]",True,"[29042,29052]","[false,false]",calendar crosscheck only
+True,0,"[false,false]",M024,"[false,false,false,false]","[false,false]",True,[],"[false,false]",supplement required
+True,0,"[false,false]",M025,"[false,false,false,false]","[false,false]",True,[],"[false,false]",supplement required
+True,2,"[true,false]",M026,"[true,false,true,true]","[true,false]",True,"[29042,29052]","[true,false]",calendar crosscheck only
+True,0,"[true,false]",M027,"[false,false,false,false]","[true,false]",False,[],"[true,false]",supplement required
+True,0,"[true,false]",M028,"[false,false,false,false]","[true,false]",False,[],"[true,false]",supplement required
+True,2,"[true,false]",M030,"[true,false,true,true]","[true,false]",True,"[29042,29052]","[true,false]",calendar crosscheck only
+True,0,"[false,false]",M033,"[false,false,false,false]","[false,false]",True,[],"[false,false]",supplement required
+True,0,"[false,false]",M044,"[false,false,false,false]","[false,false]",True,[],"[false,false]",supplement required
+True,2,"[true,false]",M049,"[false,false,true,false]","[true,false]",False,"[29042,29052]","[true,false]",uses locked sites for earlier export
+True,2,"[true,true]",M050,"[true,true,true,true]","[true,true]",True,"[29042,29052]","[true,true]",calendar crosscheck only

@@ -1,0 +1,43 @@
+--- a/artifacts/dolma-transfer/strict-complete-v2/features.py
++++ b/artifacts/dolma-transfer/strict-complete-v2/features.py
+@@ -40,7 +40,7 @@
+   for mode,z in x.items():
+    a=z[:,:,j]
+    h=a.mean(0)
+-   rows[mode]=dict(profile=h.tolist(),corr=float(torch.corrcoef(torch.stack([h,r]))[0,1]),contrast=ci(a[:,r.argmax()]-a[:,r.argmin()],.05/len(refs)),delta_max=float((a-x['natural'][:,:,j]).abs().max()))
++   rows[mode]=dict(profile=h.tolist(),corr=None if mode=='homogeneous' and h.max()==h.min() else float(torch.corrcoef(torch.stack([h,r]))[0,1]),contrast=ci(a[:,r.argmax()]-a[:,r.argmin()],.05/len(refs)),delta_max=float((a-x['natural'][:,:,j]).abs().max()))
+   out[str(k)]=dict(ref=r.tolist(),rows=rows,passed=all(rows[v]['corr']>.8 and rows[v]['contrast'][1]>0 for v in list(rows)[:5]) and rows['shift']['delta_max']<1e-4)
+  return out
+ hist=[(20695,-1),(24547,-1)]
+--- a/artifacts/dolma-transfer/strict-complete-v2/output_run.py
++++ b/artifacts/dolma-transfer/strict-complete-v2/output_run.py
+@@ -1,5 +1,8 @@
+ from core import *
+-exec((D/'outputs.py').read_text().split('for step in [29052')[0])
++import hashlib
++src=(D/'outputs.py').read_text().split('for step in [29052')[0]
++src=src.replace('stored = np.load(raw / "output29052.npz")','').replace('assert years == stored["subset"].tolist()', 'assert hashlib.sha256(json.dumps(years).encode()).hexdigest()=="a30360996506f2dc95899327a1d97f961bc5be82d1d95b69777c8f6573240fc9"')
++exec(src)
+ def run(net,extra=None):
+  global m,w,U
+  m=net;w=m.layer(15,'ff_out').T
+@@ -14,7 +17,7 @@
+  scan=[]
+  for u in torch.where(high)[0].tolist():
+   sign=int(torch.sign(x.mean(0)@w[u]))
+-  z=enttest(x,u,dose*sign).mean(0)
++  z=enttest(x,u,dose*sign).cpu().mean(0)
+   scan.append([u,sign,*z.tolist(),float(norm[u]),float(var[u])])
+  chosen=[q[:2] for q in sorted([r for r in scan if r[2]>0 and r[5]>0],key=lambda r:r[6],reverse=True)[:3]]
+  units=[]
+--- a/artifacts/dolma-transfer/strict-complete-v2/spikes_run.py
++++ b/artifacts/dolma-transfer/strict-complete-v2/spikes_run.py
+@@ -19,7 +19,7 @@
+  for b in fresh()[:128,:64].split(16):
+   v=[];w=[];y=[]
+   def hook(i,o,x,*args):
+-   h=x.abs().flatten(1).median(1).values
++   h=x.abs().flatten(1).cpu().median(1).values.to(x.device)
+    v.append(x[:,:,g[0]]);w.append(h);y.append((x.abs()/h[:,None,None]>100).any(2).sum(1))
+   m(b,hook)
+   hits.append(torch.stack(v,1));med.append(torch.stack(w,1));pos.append(torch.stack(y,1))

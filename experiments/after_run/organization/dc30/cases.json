@@ -1,0 +1,18 @@
+{
+  "bases-r1/0": {"kind":"stats","mode":"nom","models":[20]},
+  "bases-r1/2": {"kind":"stats","mode":"path","models":[720,2160,5760,10800,15840,20160,23040,27840],"natural":true,"public":true},
+  "explain-r1/0": {"kind":"stats","mode":"bridge","refs":["p10800","p15840","p20160","p2160","p23040","p27840","p5760","p720","r2160","r720","stress"]},
+  "parents-a1/0": {"kind":"native","mode":"replay","parent":720,"refs":["nom"],"siblings":14,"steps":20,"windows":[720]},
+  "parents-a1/1": {"kind":"native","mode":"replay","parent":2160,"refs":["nom"],"siblings":14,"steps":20,"windows":[2160]},
+  "parents-b1/0": {"kind":"native","mode":"replay","parent":5760,"refs":["nom"],"siblings":14,"steps":20,"windows":[5760]},
+  "parents-b1/1": {"kind":"native","mode":"replay","parent":10800,"refs":["nom"],"siblings":14,"steps":20,"windows":[10800]},
+  "parents-b1/2": {"kind":"native","mode":"replay","parent":15840,"refs":["nom"],"siblings":14,"steps":20,"windows":[15840]},
+  "parents-c1/0": {"kind":"native","mode":"replay","parent":20160,"refs":["nom"],"siblings":14,"steps":20,"windows":[20160]},
+  "parents-c1/1": {"kind":"native","mode":"replay","parent":23040,"refs":["nom"],"siblings":14,"steps":20,"windows":[23040]},
+  "parents-c1/2": {"kind":"native","mode":"replay","parent":27840,"refs":["nom"],"siblings":14,"steps":20,"windows":[27840]},
+  "recheck-r1/0": {"audit_only":true,"kind":"native","mode":"replay","parent":720,"refs":["nom","orig"],"siblings":0,"steps":20,"windows":[720]},
+  "recheck-r1/1": {"audit_only":true,"kind":"native","mode":"replay","parent":2160,"refs":["nom","orig"],"siblings":0,"steps":20,"windows":[2160]},
+  "recheck-r1/2": {"kind":"stats","mode":"orthogonal","models":[720,2160,5760,10800,15840,20160,23040,27840],"natural":true,"refs":["nom"]},
+  "score-r1/0": {"kind":"stats","mode":"score","refs":["p10800","p15840","p20160","p2160","p23040","p27840","p5760","p720","r2160","r720"]},
+  "score-r1/1": {"kind":"stats","mode":"judge","refs":["p10800","p15840","p20160","p2160","p23040","p27840","p5760","p720"]}
+}

@@ -1,0 +1,9 @@
+{
+  "repo": "Salesforce/wikitext",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "config": "wikitext-2-raw-v1",
+  "split": "train",
+  "license": "CC-BY-SA-3.0 / GFDL",
+  "distinct_articles": 624,
+  "selection_seed": 61139
+}

@@ -1,0 +1,34 @@
+{
+  "models": [
+    {
+      "rank": 1,
+      "id": "datadecide-dolma1_7-90m",
+      "model": "allenai/DataDecide-dolma1_7-90M",
+      "revision": "cd8df3a29d8663297ba7b1afb82b77ec07eff5f2",
+      "total_parameters": 124507152,
+      "stored_tensor_elements": 124507152,
+      "architecture": "dense_or_hybrid",
+      "final_norm": true
+    },
+    {
+      "rank": 2,
+      "id": "harshbhanushali7705-bhanu-98m-base",
+      "model": "HarshBhanushali7705/Bhanu-98M-Base",
+      "revision": "2211098734b20c4e6aa59aac3825f6d8b0994a59",
+      "total_parameters": 98411904,
+      "stored_tensor_elements": 98411904,
+      "architecture": "dense_or_hybrid",
+      "final_norm": true
+    },
+    {
+      "rank": 3,
+      "id": "mojolearn-162m",
+      "model": "mojolearn-ai/mojolearn-162m",
+      "revision": "7bb97ffcf51412d3140c70db9f46184e524c27ff",
+      "total_parameters": 162147840,
+      "stored_tensor_elements": 162147840,
+      "architecture": "dense_or_hybrid",
+      "final_norm": false
+    }
+  ]
+}

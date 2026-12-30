@@ -1,0 +1,14 @@
+{
+  "age-r1/0": {"kind":"stats","mode":"age","models":[240,1000,3100,8020,9600,14400,19200,22480,25640,29052],"refs":["population"]},
+  "census-r1/0": {"kind":"stats","mode":"census","runs":true},
+  "cue-r1/0": {"kind":"stats","mode":"cue","models":[29052],"refs":["blind","census","reveal"],"threshold":true},
+  "cue-r2/0": {"kind":"stats","mode":"cue","models":[29052],"refs":["blind","census","reveal"],"threshold":true},
+  "held-r1/0": {"kind":"stats","mode":"held","models":[9600,19200,29052],"refs":["census","cue"]},
+  "nominate-r1/0": {"kind":"stats","mode":"nominate","models":[29020,29040,29052],"refs":["panels"]},
+  "oracle-r1/0": {"kind":"stats","mode":"oracle","models":[29020,29040,29052],"refs":["panels","selection"]},
+  "panels-r1/0": {"corpus":true,"kind":"stats","mode":"panels"},
+  "population-r2/0": {"kind":"stats","mode":"population","models":[29052],"refs":["census"]},
+  "slab-r1/0": {"batches":[881,9321,10361,17261,19481,27661],"kind":"stats","mode":"slab","models":[880,9320,10360,17260,19480,27660]},
+  "verify-r1/0": {"kind":"stats","mode":"confirm","models":[29052],"refs":["census","population"],"runs":true},
+  "verify-r1/1": {"kind":"stats","mode":"eligibility","refs":["cal","census"],"runs":true}
+}

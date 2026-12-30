@@ -1,0 +1,16 @@
+{
+  "audit-r1/1": {"kind":"stats","mode":"dec","models":[29052],"refs":["cap","pre"]},
+  "count-r1/2": {"kind":"stats","mode":"reflect","models":[960,5040,29052]},
+  "pred-r1/1": {"kind":"stats","mode":"port","models":[29052]},
+  "relax-r1/0": {"kind":"stats","mode":"positive"},
+  "relax-r1/1": {"kind":"stats","mode":"where","models":[960,5040,29052]},
+  "roster-r1/1": {"kind":"stats","mode":"checkport","models":[29052],"refs":["cap"]},
+  "tri-r1/0": {"kind":"stats","mode":"capacity","models":[960,5040,29052],"refs":["pre"]},
+  "use-r1/0": {"analysis":"screen","kind":"stats","mode":"use","models":[960,5040,11280,22800,29052],"refs":["freeze"]},
+  "use-r1/1": {"analysis":"joint","kind":"stats","mode":"use","models":[960,5040,29052],"refs":["freeze"]},
+  "use-r1/2": {"analysis":"early","kind":"stats","mode":"use","models":[5040],"refs":["freeze"]},
+  "use-r2/0": {"analysis":"joint","kind":"stats","mode":"use","models":[960,5040,29052],"refs":["freeze"]},
+  "use-r2/1": {"analysis":"early","kind":"stats","mode":"use","models":[5040],"refs":["freeze"]},
+  "verify-r1/0": {"kind":"stats","mode":"verify","models":[29052],"refs":["mass"]},
+  "verify-r1/1": {"kind":"stats","mode":"rep","models":[960,5040,29052],"refs":["where"]}
+}

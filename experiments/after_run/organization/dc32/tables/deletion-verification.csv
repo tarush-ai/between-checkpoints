@@ -1,0 +1,2 @@
+clean,decisions,flips,identical,locations,max_abs,max_net,reference,noop,negative,random_collisions,retrospective_max_error,interaction_flips
+"[[true,true],[true,true]]",320,0,True,"[[2,13,2,8,0],[2,12,0,9,0]]",1.161331141249361e-06,9.577028382939641e-07,"[14,13]","[1.9188711235074152e-05,2.1392991211399703e-05,2.3324898982934883e-05,2.5933070244121836e-05,3.6887190557166605e-05]","[0,0,0,0]","[0,0,0,0]",6.787336132574318e-07,0

@@ -1,0 +1,15 @@
+{
+  "revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+  "shard": "en/c4-validation.00000-of-00008.json.gz",
+  "sha256": "1f25b6af12da84115301d4ee93ea5246c8fea5bb4a2008472794d95b917cc97f",
+  "examined": 3109,
+  "eligible": 800,
+  "seed": 1713,
+  "panel": "d4864035cc09560c63824d4a9b2e13054d87dd0e3a5c0616846523b544cbbafe",
+  "vocab": "29184a8ab7e56ec6ff2bcffb4c2a1bb6ea15b82aec4c966e7ebacb896e853233",
+  "fixture": [
+    433,
+    1113,
+    15
+  ]
+}
